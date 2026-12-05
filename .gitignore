@@ -1,0 +1,19 @@
+# Secrets
+.env
+*.pem
+*service-account*.json
+cred*.json
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Local data
+*.db
+uploads/
+
+# IDE
+.idea/
+.vscode/
